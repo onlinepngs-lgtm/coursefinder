@@ -1,0 +1,5 @@
+{
+  "/api/public/courses/route": "app/api/public/courses/route.js",
+  "/(public)/page": "app/(public)/page.js",
+  "/(public)/courses/page": "app/(public)/courses/page.js"
+}
